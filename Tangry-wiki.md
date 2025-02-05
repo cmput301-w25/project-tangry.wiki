@@ -10,3 +10,5 @@ After initializing the project, adding all user stories to the Scrum board, and 
 
 ## Second Meeting
 Before meeting with TA, Liam, Jacob, Carlos and Daniel were discussing how we could split the user stories, as well as look further ahead in the project by potentially planning our special functionality (heat map based on reactions of users). Aside from this Mohammed and Mazen were discussing with the entire group about how they think the UI should look like and what kind of experience the app would offer.
+
+Chatted about CRC Cards and general guidance to onboard everyone quickly. Discussed about backlog and the tasks we should have inside of each user story. Discussed how to split the work more realistically and not assign tasks that could be dependable.
