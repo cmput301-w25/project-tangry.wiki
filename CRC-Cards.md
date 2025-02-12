@@ -1,1 +1,3 @@
-![CRC_diagram drawio (1)](https://github.com/user-attachments/assets/216be1be-ace2-4dc5-b19a-47f75db74ffa)
+
+![CRC_diagram drawio (2)](https://github.com/user-attachments/assets/f48df99d-58eb-40b4-bf4a-2481d619261d)
+
