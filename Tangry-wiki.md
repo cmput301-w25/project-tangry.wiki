@@ -15,3 +15,6 @@ Chatted about CRC Cards and general guidance to onboard everyone quickly. Discus
 
 ## Third Meeting - February 11
 Prior to meeting with the TA, Mazen, Daniel, Mohmad and Jacob were discussing Figma, the work completed, and ensuring deadlines were being met. TA stressed the importance of the UI mockup; all the user stories should be covered in the UI mockup. Confirmed correctness of issues, subissues, user stories, milestones, UI mockups, CRC cards and other deliverables for project part 2. Expressed and clarified confusion about project part 1 mark. To request mark change email Henry and CC the TA. TA also clarified that UML diagram does not have to be "exact". Omission of some classes/implementations is ok (AppCompatActivity, Serializable etc.). Wow factor does not require a user story, implement right away.
+
+## Fourth Meeting - February 25
+Meeting with Akalanka: Requirements needed for project part 3 are documentation, uml, testing etc. Not only codebase work. Part 3 - UML class diagram weekly updates, need to get the project to 40% for Pt 3. This means fully complete tested, UI fixes, proper function etc. Implement MVC in codebase: double check this before delivery of project.
