@@ -22,8 +22,13 @@ Meeting with Akalanka: Requirements needed for project part 3 are documentation,
 ##Fifth Meeting - March 4
 Review items that should be implemented. Move some user stories/subtasks to in progress and update the cards in the Home Screen to have a different size if no image is uploaded. Chatted about what we are expected to have for Monday (login/filtering/ui enhancements/business logic and more). We also discuss about the UML and the improvements that are expected: missing important attributes, database classes missing, UI classes and controller classes, main activity missing. Also, we have to update the Figmas to match our UI. Wealso split the work among us: 
 Daniel: Working on Firebase setup, storage and photo compression.
+
 Carlos: Project setup, Emotion options, Emotion Posts, Emotion Card and refactoring code to apply MVC architecture
+
 Liam: UI enhancement and UML
+
 Mohammed: Filtering and Sorting stories from user stories 4.01.01 and 4.01.02
+
 Mazen: Edit, Display details and remove post from own user
+
 Jacob: Login page (User Story 3.01.01)
