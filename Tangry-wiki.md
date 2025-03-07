@@ -32,3 +32,17 @@ Daniel: Working on Firebase setup, storage and photo compression.
 - Mazen: Edit, Display details and remove post from own user
 
 - Jacob: Login page (User Story 3.01.01)
+
+## Sixth Meeting: Summary & Action Items  
+
+### **Current Bugs & Issues**  
+- **Social Situation Bug**: Invalid state occurs when changing options.  
+- **Username Validation Bug**: The system allows an empty username to be marked as successful, even when it fails.  
+- **Unique Username Enforcement**: The system does not properly enforce unique usernames; this needs to be fixed.  
+
+### **Next Steps**  
+- Investigate and resolve the above bugs.  
+- Update test cases to reflect bug fixes.  
+- Review and update Figma designs to align with recent changes.  
+
+
