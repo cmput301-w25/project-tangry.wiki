@@ -34,7 +34,7 @@ Daniel: Working on Firebase setup, storage and photo compression.
 - Jacob: Login page (User Story 3.01.01)
 
 ## Sixth Meeting: Summary & Action Items  
-
+Today, we decided to meet for 12 hours to work on our beloved app. After lots of discussions we were able to detect some bugs. Here they are:
 ### **Current Bugs & Issues**  
 - **Social Situation Bug**: Invalid state occurs when changing options.  
 - **Username Validation Bug**: The system allows an empty username to be marked as successful, even when it fails.  
