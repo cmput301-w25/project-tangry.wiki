@@ -1,4 +1,4 @@
 
-![FINALCRCDIAGRAM](https://github.com/user-attachments/assets/28c84b72-1767-4fc7-8888-0ee1e4e7eb85)
 
 
+![CRC_diagram drawio (3)](https://github.com/user-attachments/assets/a8ced8ae-12ee-4419-9b83-1074b70e236d)
