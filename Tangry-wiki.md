@@ -45,4 +45,19 @@ Today, we decided to meet for 12 hours to work on our app. After lots of discuss
 - Update test cases to reflect bug fixes.  
 - Review and update Figma designs to align with recent changes.  
 
+## Seventh Meeting - March 18
+We discussed what we did this week, and the general approach to testing. We also split the work for this week and the next as shown below. We decided that each one will add his assigned user stories to the scrum board.
+
+- Carlos: WOW Factor, Update User story.
+
+- Daniel: Implementing the camera function, User story 7, and Testing except UI.
+
+- Liam: All maps (User Stories 6).
+
+- Mohammed: Filtering.
+
+- Mazen: Comments, and UI Testing.
+
+- Jacob: Do following functions, and public/private posts, Search for and add user
+
 
