@@ -61,3 +61,5 @@ We discussed what we did this week, and the general approach to testing. We also
 - Jacob: Do following functions, and public/private posts, Search for and add user
 
 
+## Eighth Meeting - March 25
+We discussed what everyone did for the past week and got feedback from the TA. We also discussed how to improve the WOW factor by balancing how to gain points. We also talked about the application pitch which we have to do live. The pitch is going to be held next Tuesday and we are given 6 minutes. The TA adivsed us to emphasize on the WOW factor since it will make our application stand out. We discussed next steps for the project and planned to meet one last time before the due date to go over everything. Overall it was a very productive meeting.
