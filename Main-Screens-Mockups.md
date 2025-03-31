@@ -1,1 +1,2 @@
-![Mockups](https://github.com/user-attachments/assets/d06e1c54-461d-4e24-ad53-89b5cc235273)
+
+![Main Application (2)](https://github.com/user-attachments/assets/691e179a-451f-4d1a-ac1e-925b0a76e3d3)
