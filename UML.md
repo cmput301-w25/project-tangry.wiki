@@ -1,2 +1,2 @@
 
-![Tangry](https://github.com/user-attachments/assets/89b6508a-ec3a-4eb8-bd5d-15dad7f7fdf6)
+![Tangry](https://github.com/user-attachments/assets/4b01ccb7-d216-47a5-8750-7c122ddef637)
