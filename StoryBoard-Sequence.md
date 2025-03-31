@@ -1,1 +1,1 @@
-![StoryBoard Sequence](https://github.com/user-attachments/assets/99b49cf0-ce15-4135-b494-d42dea9fbda0)
+![Main Application (1)](https://github.com/user-attachments/assets/aa801b6b-1306-4212-be7f-462b92b054e5)
